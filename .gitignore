@@ -1,0 +1,14 @@
+# MongoDB data
+data/db/
+*.wt
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
